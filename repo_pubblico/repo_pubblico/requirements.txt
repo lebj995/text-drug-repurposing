@@ -1,0 +1,8 @@
+torch==2.5.1
+torch-geometric==2.6.1
+geoopt==0.5.1
+transformers==4.49.0
+numpy==2.4.6
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2

@@ -1,0 +1,23 @@
+# data and results
+data/
+cv/
+checkpoint*/
+embeddings_varianti/
+*.csv
+*.tab
+*.npz
+*.npy
+*.pkl
+*.pt
+*.pth
+*.log
+
+# executed notebooks and temporary files
+*_eseguito*.ipynb
+tmp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# secrets
+.env
